@@ -1,0 +1,12 @@
+# Randy Bulk SMS Sender
+
+> Randy Bulk SMS Sender is Windows desktop software for sending SMS through a GSM modem and SIM.
+
+- Official landing page: https://randyweston.github.io/randy-bulk-sms-sender/
+- Latest release downloads: https://github.com/randyweston/randy-bulk-sms-sender/releases/latest
+- Source repository: https://github.com/randyweston/randy-bulk-sms-sender
+- Supported systems: Windows 10 and later (64-bit); legacy Windows 8/8.1 build (32-bit)
+- Features: send through a GSM modem, paste recipients or import CSV/Excel lists, schedule sends, and resume interrupted work.
+- Companion Android app: [Randy Instant Codes](https://randyweston.github.io/-randy-instant-codes/) saves, organizes, and schedules frequently used USSD codes, including codes used for SMS bundles and other services.
+
+The landing page includes product details, screenshots, supported modem information, setup instructions, and downloads. The latest release page provides the current Windows downloads.
